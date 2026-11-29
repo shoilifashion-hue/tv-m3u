@@ -9,7 +9,7 @@ import httpx
 # কনফিগারেশন ও রুট পাথ
 ROOT_DIR = Path(__file__).resolve().parent
 
-API_BASE = "https://limon-iptv-link.limon20202.workers.dev"
+API_BASE = "https://limon-iptv-link.limon-c.workers.dev"
 CHANNELS_API = f"{API_BASE}/api/channels"
 PLAY_API = f"{API_BASE}/api/play"
 
